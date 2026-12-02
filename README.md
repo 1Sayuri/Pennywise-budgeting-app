@@ -38,5 +38,5 @@ Developed for CSCI 3033 at Middle Tennessee State University, Fall 2026.
 
 ## Contributors
 
-- Elif Mutlu
-- Sayuri
+- Elif Nalan Mutlu
+- Sayuri Shrestha
